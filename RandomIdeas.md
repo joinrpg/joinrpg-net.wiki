@@ -17,3 +17,5 @@ Need some way to create default values for fields or mass-assigning them.
 А можно ли сделать (или, может всё уже есть?) возможность оставлять
 комментарии, на странице группы, которые будут видны участникам
 группы?
+
+https://docs.google.com/document/d/1tpehaRvgBo4hMPBbzHYl_FalvLcvUqh3mJBYW4ld460/edit
